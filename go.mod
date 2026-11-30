@@ -3,11 +3,11 @@ module example
 go 1.27.0
 
 require (
-	github.com/efegreat/forgo v1.1.1
-	github.com/efegreat/forgo-adapter v1.0.1
-	github.com/efegreat/forgo-adapter/otel v1.0.1
-	github.com/efegreat/forgo-adapter/rabbitmq v1.0.1
-	github.com/efegreat/forgo-adapter/redis v1.0.1
+	github.com/efegreat/forgo v1.1.2
+	github.com/efegreat/forgo-adapter v1.0.2
+	github.com/efegreat/forgo-adapter/otel v1.0.2
+	github.com/efegreat/forgo-adapter/rabbitmq v1.0.2
+	github.com/efegreat/forgo-adapter/redis v1.0.2
 	github.com/google/uuid v1.6.0
 	github.com/lib/pq v1.12.3
 	github.com/rabbitmq/amqp091-go v1.17.0
@@ -40,14 +40,14 @@ require (
 	github.com/ebitengine/purego v0.10.1 // indirect
 	github.com/efegreat/bingo v1.0.0 // indirect
 	github.com/felixge/httpsnoop v1.1.0 // indirect
-	github.com/gabriel-vasile/mimetype v1.4.15 // indirect
+	github.com/gabriel-vasile/mimetype v1.4.16 // indirect
 	github.com/go-gorp/gorp/v3 v3.1.0 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-ole/go-ole v1.3.0 // indirect
 	github.com/go-playground/locales v0.14.2 // indirect
 	github.com/go-playground/universal-translator v0.18.2 // indirect
-	github.com/go-playground/validator/v10 v10.30.5 // indirect
+	github.com/go-playground/validator/v10 v10.30.6 // indirect
 	github.com/golang-jwt/jwt/v5 v5.3.1 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.30.0 // indirect
 	github.com/klauspost/compress v1.20.1 // indirect
