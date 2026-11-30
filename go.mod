@@ -4,10 +4,10 @@ go 1.27.0
 
 require (
 	github.com/efegreat/forgo v1.1.1
-	github.com/efegreat/forgo-adapter v1.0.0
-	github.com/efegreat/forgo-adapter/otel v1.0.0
-	github.com/efegreat/forgo-adapter/rabbitmq v1.0.0
-	github.com/efegreat/forgo-adapter/redis v1.0.0
+	github.com/efegreat/forgo-adapter v1.0.1
+	github.com/efegreat/forgo-adapter/otel v1.0.1
+	github.com/efegreat/forgo-adapter/rabbitmq v1.0.1
+	github.com/efegreat/forgo-adapter/redis v1.0.1
 	github.com/google/uuid v1.6.0
 	github.com/lib/pq v1.12.3
 	github.com/rabbitmq/amqp091-go v1.16.0
